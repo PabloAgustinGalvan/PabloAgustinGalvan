@@ -27,6 +27,7 @@ Me enfoco en construir **APIs REST limpias en Java 17+ y Spring Boot** con persi
 
 | Proyecto | Rol y Contexto | Stack Principal | Enlaces |
 | :--- | :--- | :--- | :--- |
+| **[Turnos API — Reservas con JWT](https://github.com/PabloAgustinGalvan/turnos-api)** | Desarrollador Backend Java · Proyecto Propio | `Java 17` · `Spring Boot 3` · `Spring Security + JWT` · `PostgreSQL` · `Swagger` · `Docker` · `JUnit 5 / MockMvc` · `CI` | [Código](https://github.com/PabloAgustinGalvan/turnos-api) |
 | **[Sistema de Gestión para Gimnasios — API REST](https://github.com/PabloAgustinGalvan/sistema-gimnasio-backend)** | Desarrollador Backend Java · Proyecto Propio | `Java 17` · `Spring Boot 3` · `Spring Data JPA` · `PostgreSQL` · `Docker` · `Swagger` · `JUnit 5` · `CI` | [Código](https://github.com/PabloAgustinGalvan/sistema-gimnasio-backend) |
 | **[Último Tren](https://github.com/JonathanPonceJDK/ultimoTren_backlog)** | Dev C# & Analista QA · Lab. de Construcción de Software (UNGS, equipo Scrum de 7) | `C#` · `Unity 6 (Netcode/Relay)` · `Scrum` · `Jira (+390 casos QA)` · `GitHub (+470 PRs)` · `Claude Code` | [QA / Backlog](https://github.com/JonathanPonceJDK/ultimoTren_backlog) · [Proyecto](https://github.com/JonathanPonceJDK/ultimoTren_proyecto) |
 | **[Portfolio Web Personal](https://pablo-galvan.netlify.app/)** | Diseño & Desarrollo · Sitio Estático | `HTML5` · `CSS3` · `JavaScript` · `Netlify` | [Live](https://pablo-galvan.netlify.app/) · [Código](https://github.com/PabloAgustinGalvan/portfolio) |
@@ -38,6 +39,7 @@ Me enfoco en construir **APIs REST limpias en Java 17+ y Spring Boot** con persi
 **Backend & APIs**  
 ![Java](https://img.shields.io/badge/Java_17+-0F172A?style=flat-square&logo=openjdk&logoColor=38BDF8)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-0F172A?style=flat-square&logo=springboot&logoColor=6DB33F)
+![Spring Security](https://img.shields.io/badge/Spring_Security_%2B_JWT-0F172A?style=flat-square&logo=springsecurity&logoColor=6DB33F)
 ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-0F172A?style=flat-square&logo=spring&logoColor=6DB33F)
 ![Hibernate](https://img.shields.io/badge/Hibernate-0F172A?style=flat-square&logo=hibernate&logoColor=BCAE79)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8)
